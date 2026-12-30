@@ -1,0 +1,2 @@
+# Quality gate
+Score each applicable dimension 0 (broken), 1 (plausible but imperfect), or 2 (convincing): identity, anatomy, perspective, light, materials, optics, background, text. Mark unavailable evidence N/A. Any severe defect requires revision regardless of total. Record model/version, prompt, reference permissions, and observed defects. Compare revisions under equivalent settings where possible. Scores are subjective, not proof of authenticity.
